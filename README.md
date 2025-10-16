@@ -80,6 +80,9 @@ README.md → Summary of the project and steps taken
 - Ensures infrastructure availability, replication (EFS), and network connectivity.  
 - Maintains the hypervisor, hardware, and regional redundancy.
 
+## Conclusion
+- Completing this project helped me gain confidence in managing AWS EC2 storage. I learned how to create and attach EBS volumes, take snapshots, and mount EFS for shared storage. I also understood the importance of configuring security groups, verifying connections, and applying the shared responsibility model. Overall, this project strengthened my practical understanding of AWS storage management and cloud infrastructure operations.
+
 **Customer Responsibilities:**
 - Configuring, mounting, and managing volumes on EC2 instances.  
 - Setting up appropriate **security groups** and **network access rules**.  
